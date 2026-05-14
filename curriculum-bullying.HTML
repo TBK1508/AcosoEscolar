@@ -1,0 +1,291 @@
+<html>
+<head>
+<title> Todos contra el bullying </title>
+
+<style>
+body {
+    background-color: #E8F9FF;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #007B96;
+    border-radius: 12px;
+    background-color: #CFF2FF;
+}
+
+.banner {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+header {
+    text-align: center;
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.tab-btn {
+    background-color: #007B96;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.tab-btn:hover {
+    background-color: #005f73;
+    transform: scale(1.05);
+}
+
+.tab-content {
+    display: none;
+    margin-top: 20px;
+}
+
+.activo {
+    display: block;
+}
+
+.cuadro {
+    padding: 15px;
+    border: 2px solid #007B96;
+    border-radius: 10px;
+    background-color: #EBFBFF;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.texto {
+    margin-bottom: 10px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.linea-imagen {
+    border: 2px dashed #007B96;
+    height: 150px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+/* NUEVO: hacer visible siempre los datos */
+footer {
+    position: fixed;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #007B96;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    font-size: 13px;
+}
+</style>
+
+<script>
+function mostrarTab(id) {
+    let tabs = document.querySelectorAll(".tab-content");
+    tabs.forEach(tab => tab.classList.remove("activo"));
+    document.getElementById(id).classList.add("activo");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<header>
+
+<img src="4.jpg" class="banner">
+
+<h1> TODOS CONTRA EL BULLYING </h1>
+<h2> ACOSO ESCOLAR </h2>
+
+<p><b>Bienvenido</b></p>
+<p>Esta página busca informar, prevenir y generar conciencia sobre el bullying escolar, un problema que afecta a millones de estudiantes en todo el mundo y que puede tener consecuencias graves en la vida de quienes lo sufren.</p>
+
+</header>
+
+<div class="tabs">
+<button class="tab-btn" onclick="mostrarTab('tipos')">Tipos</button>
+<button class="tab-btn" onclick="mostrarTab('causas')">Causas</button>
+<button class="tab-btn" onclick="mostrarTab('consecuencias')">Consecuencias</button>
+<button class="tab-btn" onclick="mostrarTab('prevencion')">Prevención</button>
+<button class="tab-btn" onclick="mostrarTab('soluciones')">Soluciones</button>
+</div>
+
+
+<div id="tipos" class="tab-content activo">
+<div class="cuadro">
+
+<div class="linea-imagen">
+<img src="1.jpg" style="width:100%; height:100%; object-fit:cover;">
+</div>
+
+<h2>Tipos de Bullying</h2>
+
+<p class="texto">
+El bullying puede manifestarse de diferentes formas dentro del entorno escolar, y no siempre es fácil de identificar. Este tipo de violencia puede ser directa o indirecta, y suele repetirse con el tiempo, generando un ambiente de miedo e inseguridad en la víctima. Es importante reconocer cada tipo para poder actuar a tiempo y evitar que el problema crezca.
+</p>
+
+<p class="texto">
+Cada forma de acoso afecta de manera distinta, pero todas tienen en común el daño emocional y psicológico que provocan. Comprender estas diferencias ayuda a detectar señales y brindar apoyo adecuado a quienes lo necesitan.
+</p>
+
+<ul>
+<li>Físico</li>
+<li>Verbal</li>
+<li>Psicológico</li>
+<li>Social</li>
+<li>Ciberbullying</li>
+</ul>
+
+</div>
+</div>
+
+
+<div id="causas" class="tab-content">
+<div class="cuadro">
+
+<h2>Causas del Bullying</h2>
+
+<p class="texto">
+El bullying no aparece de la nada, sino que es el resultado de distintos factores personales, familiares y sociales. Muchas veces, los agresores reflejan conductas aprendidas en su entorno o buscan ejercer control sobre otros para sentirse superiores.
+</p>
+
+<p class="texto">
+También influyen aspectos emocionales, como la falta de empatía o dificultades para manejar la frustración. Entender las causas permite trabajar en la prevención desde casa, la escuela y la sociedad en general.
+</p>
+
+<ul>
+<li>Falta de valores</li>
+<li>Problemas familiares</li>
+<li>Influencia social</li>
+<li>Baja autoestima</li>
+</ul>
+
+<div class="linea-imagen">
+<img src="2.jpg" style="width:100%; height:100%; object-fit:cover;">
+</div>
+
+</div>
+</div>
+
+
+<div id="consecuencias" class="tab-content">
+<div class="cuadro">
+
+<div class="linea-imagen">
+<img src="6.jpg" style="width:100%; height:100%; object-fit:cover;">
+</div>
+
+<h2>Consecuencias</h2>
+
+<p class="texto">
+Las consecuencias del bullying pueden ser muy graves y afectar tanto a corto como a largo plazo. Las víctimas pueden desarrollar problemas emocionales como ansiedad, tristeza constante o pérdida de confianza en sí mismas.
+</p>
+
+<p class="texto">
+En algunos casos, el impacto es tan fuerte que influye en el rendimiento escolar y en las relaciones sociales. Por eso, es fundamental atender el problema a tiempo y brindar apoyo emocional adecuado.
+</p>
+
+<ul>
+<li>Problemas emocionales</li>
+<li>Bajo rendimiento escolar</li>
+<li>Aislamiento social</li>
+<li>Problemas de salud mental</li>
+</ul>
+
+</div>
+</div>
+
+
+<div id="prevencion" class="tab-content">
+<div class="cuadro">
+
+<h2>Prevención</h2>
+
+<div class="linea-imagen">
+<img src="7.jpg" style="width:100%; height:100%; object-fit:cover; display:block;">
+</div>
+
+<p class="texto">
+Prevenir el bullying es responsabilidad de todos: estudiantes, maestros y familias. La educación en valores como el respeto, la empatía y la tolerancia es clave para crear un ambiente escolar sano.
+</p>
+
+<p class="texto">
+Fomentar la comunicación y estar atentos a cambios en el comportamiento de los estudiantes puede ayudar a detectar situaciones de riesgo antes de que se conviertan en un problema mayor.
+</p>
+
+<ul>
+<li>Fomentar respeto</li>
+<li>Comunicación</li>
+<li>Educación emocional</li>
+<li>Supervisión</li>
+</ul>
+
+</div>
+</div>
+
+
+<div id="soluciones" class="tab-content">
+<div class="cuadro">
+
+<h2>Soluciones</h2>
+
+<p class="texto">
+Cuando el bullying ya está presente, es importante actuar de manera inmediata y responsable. No se debe ignorar la situación, ya que esto puede empeorar el problema.
+</p>
+
+<p class="texto">
+Las soluciones deben involucrar apoyo emocional, intervención escolar y participación de la familia. Crear un entorno seguro y de confianza es fundamental para que la víctima pueda expresarse y recibir ayuda.
+</p>
+
+<ul>
+<li>Apoyo psicológico</li>
+<li>Programas escolares</li>
+<li>Reglas claras</li>
+<li>Participación social</li>
+</ul>
+
+<div class="linea-imagen">
+<img src="10.jpg" style="width:100%; height:100%; object-fit:cover;">
+</div>
+
+</div>
+</div>
+
+
+<footer>
+
+<h3>Datos del autor</h3>
+
+<p><b>Nombre:</b> JOSÉ FRANCISCO ROSALES FÉLIX</p>
+<p><b>Grado y grupo:</b> 6"C"</p>
+<p><b>Escuela:</b> Colegio de Estudios Científicos y Tecnológicos del Estado de Sonora, Plantel Bacobampo</p>
+<p><b>Materia:</b> Sub-Modulo 1</p>
+
+<br>
+
+<a href="paginaprincipal.html" style="color:white;">
+    IR A PAGINA PRINCIPAL
+</a>
+
+</footer>
+
+</body>
+</html>
